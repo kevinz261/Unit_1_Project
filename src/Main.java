@@ -26,7 +26,7 @@ public class Main {
         double totalBillPerPerson = totalBill / numberOfPeople;
         double tipPerPerson = tipAmount / numberOfPeople;
 
-        System.out.println();
+        System.out.println("—----------------------");
         System.out.printf("Total Tip Amount: $%.2f", tipAmount);
         System.out.println();
         System.out.printf("Total Bill Cost: $%.2f", totalBill);
@@ -34,6 +34,9 @@ public class Main {
         System.out.printf("Tip per person: $%.2f", tipPerPerson);
         System.out.println();
         System.out.printf("Total Bill per Person: $%.2f", totalBillPerPerson);
+        System.out.println();
+        System.out.println("—----------------------");
 
+        scan.close();
     }
 }
